@@ -7,7 +7,7 @@ name = "Navidrome"
 description.en = "Modern Music Server and Streamer compatible with Subsonic/Airsonic"
 description.fr = "Serveur de musique moderne et Streamer compatibles avec Subsonic/Airsonic"
 
-version = "0.64.2~ynh1"
+version = "0.65.0~ynh1"
 
 maintainers = []
 
@@ -58,12 +58,12 @@ ram.runtime = "110M"
 [resources.sources]
 
     [resources.sources.main]
-    amd64.url = "https://github.com/navidrome/navidrome/releases/download/v0.64.2/navidrome_0.64.2_linux_amd64.tar.gz"
-    amd64.sha256 = "fdd87fd107818667c2c50bc24dc6ce856962c795b3822a91f95c066cfad2c53e"
-    arm64.url = "https://github.com/navidrome/navidrome/releases/download/v0.64.2/navidrome_0.64.2_linux_arm64.tar.gz"
-    arm64.sha256 = "6d1683428cb6d99cdabc3da815b94cc161de5904820130c5b9e2e42c34dcdb15"
-    armhf.url = "https://github.com/navidrome/navidrome/releases/download/v0.64.2/navidrome_0.64.2_linux_armv7.tar.gz"
-    armhf.sha256 = "1fa5d85196d2420c21ad91bbe811706a285390808c052cec56e3f54d9c9314c3"
+    amd64.url = "https://github.com/navidrome/navidrome/releases/download/v0.65.0/navidrome_0.65.0_linux_amd64.tar.gz"
+    amd64.sha256 = "27a0509daa301c42a8e2b72acbec5152ac549b53f34f882eb48354c68ee7a3e8"
+    arm64.url = "https://github.com/navidrome/navidrome/releases/download/v0.65.0/navidrome_0.65.0_linux_arm64.tar.gz"
+    arm64.sha256 = "3f2a9348b882eff50c8317cbcf297793700e8a98a1a0d8b31473453c3db19dbb"
+    armhf.url = "https://github.com/navidrome/navidrome/releases/download/v0.65.0/navidrome_0.65.0_linux_armv7.tar.gz"
+    armhf.sha256 = "f226274d74f8cbf0d2aae6ae79329b4761ca49719d7edcb42bfd3779a933d01a"
     in_subdir = false
     
     autoupdate.strategy = "latest_github_release"
